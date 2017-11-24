@@ -23,13 +23,23 @@ Moby
 * [How Moby and Kubernetes work together](http://mobyproject.org/kubernetes/)
 
 Hierarchical Triangular Mesh (HTM)
+* [Technical Report, Microsoft Research, 2005](https://arxiv.org/pdf/cs/0701164.pdf)
 * [SkyServer HTM](http://www.skyserver.org/HTM/index.html)
 * [Old (not C#) version](http://www.skyserver.org/HTM/Old_default.aspx)
 * [Java implementation](http://www.skyserver.org/HTM/implementation.aspx)
 * [Java code from Johns Hopkins University, 2003](http://www.skyserver.org/HTM/src/java/htmSrc.jar)
+* [Copy JHU code modified for Mac](https://github.com/ajmendez/htm)
 
 HMpTy
 * [GitHub](https://github.com/thespacedoctor/HMpTy)
 Includes C++ code from Johns Hopkins University, 1998.
 * [Docs](http://hmpty.readthedocs.io/en/stable/)
+
+Hierarchical Equal Area isoLatitude Pixelation (HEALPix)
+* [Home page](http://healpix.sourceforge.net/)
+* [Source Forge](https://sourceforge.net/projects/healpix/)
+* [Wikipedia](https://en.wikipedia.org/wiki/HEALPix)
+* [Latest version 3.31, July 2016](https://sourceforge.net/projects/healpix/files/)
+* [Java port by Jan Kotek](https://github.com/jankotek/HEALPix)
+
 
