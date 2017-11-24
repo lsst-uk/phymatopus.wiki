@@ -4,23 +4,25 @@ Apache Kafka
 * https://kafka.apache.org/
 
 Apache Zookeeper
-* https://zookeeper.apache.org/
+* [Home page](https://zookeeper.apache.org/)
 * https://zookeeper.apache.org/doc/r3.4.11/
 
 Apache HBase
-* https://hbase.apache.org/
+* [Home page](https://hbase.apache.org/)
 * https://hbase.apache.org/book.html
 
 Apache Storm
-* http://storm.apache.org/
+* [Home page](http://storm.apache.org/)
 * [Talks and Videos](http://storm.apache.org/talksAndVideos.html)
 
 Docker
+* [Home page](https://www.docker.com/)
 * [Docker 17.06 Community Edition](https://www.youtube.com/watch?v=-NeaXUGEK_g)
+* [Docker Kubernetes integration](https://www.docker.com/kubernetes)
 
 Moby
 * [Mobyproject](http://mobyproject.org/)
-* [How Moby and Kubernetes work together](http://mobyproject.org/kubernetes/)
+* [Moby Kubernetes integration](http://mobyproject.org/kubernetes/)
 
 Hierarchical Triangular Mesh (HTM)
 * [Technical Report, Microsoft Research, 2005](https://arxiv.org/pdf/cs/0701164.pdf)
@@ -52,7 +54,7 @@ HyperSQL/HSQLDB
 
 gRPC general-purpose RPC framework
 * Used by Kubernetes Container Runtime Interface (CRI)
-* [Home page] (https://grpc.io/)
+* [Home page](https://grpc.io/)
 * [GitHub](https://github.com/grpc)
 * [DockerCon EU Moby Summit : containerd](https://www.youtube.com/watch?v=Vvq-zxboIp4)
 
