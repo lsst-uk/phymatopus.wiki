@@ -1,7 +1,7 @@
 Resources that might help us to understand the problems and some of the solutions that are available.
 
 Apache Kafka
-* https://kafka.apache.org/
+* [Home page](https://kafka.apache.org/)
 
 Apache Zookeeper
 * [Home page](https://zookeeper.apache.org/)
@@ -21,12 +21,12 @@ Docker
 * [Docker Kubernetes integration](https://www.docker.com/kubernetes)
 
 Moby
-* [Mobyproject](http://mobyproject.org/)
+* [Home page](http://mobyproject.org/)
 * [Moby Kubernetes integration](http://mobyproject.org/kubernetes/)
 
 Hierarchical Triangular Mesh (HTM)
+* [Home page](http://www.skyserver.org/HTM/index.html)
 * [Technical Report, Microsoft Research, 2005](https://arxiv.org/pdf/cs/0701164.pdf)
-* [SkyServer HTM](http://www.skyserver.org/HTM/index.html)
 * [Old (not C#) version](http://www.skyserver.org/HTM/Old_default.aspx)
 * [Java implementation](http://www.skyserver.org/HTM/implementation.aspx)
 * [Java code from Johns Hopkins University, 2003](http://www.skyserver.org/HTM/src/java/htmSrc.jar)
