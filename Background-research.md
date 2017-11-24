@@ -21,3 +21,15 @@ Docker
 Moby
 * [Mobyproject](http://mobyproject.org/)
 * [How Moby and Kubernetes work together](http://mobyproject.org/kubernetes/)
+
+Hierarchical Triangular Mesh (HTM)
+* [SkyServer HTM](http://www.skyserver.org/HTM/index.html)
+* [Old (not C#) version](http://www.skyserver.org/HTM/Old_default.aspx)
+* [Java implementation](http://www.skyserver.org/HTM/implementation.aspx)
+Java code from Johns Hopkins University, 2003.
+
+HMpTy
+* [GitHub](https://github.com/thespacedoctor/HMpTy)
+Includes C++ code from Johns Hopkins University, 1998.
+* [Docs](http://hmpty.readthedocs.io/en/stable/)
+
