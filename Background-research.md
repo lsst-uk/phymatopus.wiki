@@ -58,4 +58,12 @@ gRPC general-purpose RPC framework
 * [GitHub](https://github.com/grpc)
 * [DockerCon EU Moby Summit : containerd](https://www.youtube.com/watch?v=Vvq-zxboIp4)
 
+Cloud Native Computing Foundation (CNCF)
+* [Home page](https://www.cncf.io/)
+* [Charter](https://www.cncf.io/about/charter/)
+* [Projects](https://www.cncf.io/projects/)
+
+Grafana analytics platform
+* [Home page](https://grafana.com/grafana)
+
 
