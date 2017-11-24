@@ -26,7 +26,7 @@ Hierarchical Triangular Mesh (HTM)
 * [SkyServer HTM](http://www.skyserver.org/HTM/index.html)
 * [Old (not C#) version](http://www.skyserver.org/HTM/Old_default.aspx)
 * [Java implementation](http://www.skyserver.org/HTM/implementation.aspx)
-Java code from Johns Hopkins University, 2003.
+* [Java code from Johns Hopkins University, 2003](http://www.skyserver.org/HTM/src/java/htmSrc.jar)
 
 HMpTy
 * [GitHub](https://github.com/thespacedoctor/HMpTy)
