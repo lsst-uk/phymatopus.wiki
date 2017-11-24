@@ -42,4 +42,11 @@ Hierarchical Equal Area isoLatitude Pixelation (HEALPix)
 * [Latest version 3.31, July 2016](https://sourceforge.net/projects/healpix/files/)
 * [Java port by Jan Kotek](https://github.com/jankotek/HEALPix)
 
+Btrfs
+* [Main page](https://btrfs.wiki.kernel.org/index.php/Main_Page)
+* [Advanced btrfs](http://www.oracle.com/technetwork/articles/servers-storage-admin/advanced-btrfs-1734952.html)
+
+HyperSQL/HSQLDB
+* [Home page](http://hsqldb.org/)
+* [Sessions and Tansactions](http://hsqldb.org/doc/guide/sessions-chapt.html)
 
