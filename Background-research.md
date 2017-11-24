@@ -50,3 +50,10 @@ HyperSQL/HSQLDB
 * [Home page](http://hsqldb.org/)
 * [Sessions and Tansactions](http://hsqldb.org/doc/guide/sessions-chapt.html)
 
+gRPC general-purpose RPC framework
+* Used by Kubernetes Container Runtime Interface (CRI)
+* [Home page] (https://grpc.io/)
+* [GitHub](https://github.com/grpc)
+* [DockerCon EU Moby Summit : containerd](https://www.youtube.com/watch?v=Vvq-zxboIp4)
+
+
