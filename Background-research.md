@@ -66,4 +66,14 @@ Cloud Native Computing Foundation (CNCF)
 Grafana analytics platform
 * [Home page](https://grafana.com/grafana)
 
+Confluent
+* [Home page](https://www.confluent.io/)
+* [Kafka connect](https://www.confluent.io/product/connectors/)
+* [Confluent cloud](https://www.confluent.io/confluent-cloud/)
+* [PostgreSQL replication](https://www.confluent.io/blog/bottled-water-real-time-integration-of-postgresql-and-kafka/)
+* [KSQL](https://www.confluent.io/product/ksql/)
 
+Kafka related stuff
+* [Integrating Kafka and RDBMS](https://community.hortonworks.com/questions/12787/how-to-integrate-kafka-to-pull-data-from-rdbms.html)
+* [DataLabs analytics project](https://www.thedatalab.com/news/2017/live-analytics-for-streamed-data-with-kafka-and-datapa-openanalytics)
+* [Comparing Apache Spark and Apache Storm](https://static.epcc.ed.ac.uk/dissertations/hpc-msc/2015-2016/Triparna_Dasgupta-major_data_stream_processing_technologies_Triparna_Dasgupta.pdf)
