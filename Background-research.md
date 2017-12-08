@@ -77,3 +77,8 @@ Kafka related stuff
 * [Integrating Kafka and RDBMS](https://community.hortonworks.com/questions/12787/how-to-integrate-kafka-to-pull-data-from-rdbms.html)
 * [DataLabs analytics project](https://www.thedatalab.com/news/2017/live-analytics-for-streamed-data-with-kafka-and-datapa-openanalytics)
 * [Comparing Apache Spark and Apache Storm](https://static.epcc.ed.ac.uk/dissertations/hpc-msc/2015-2016/Triparna_Dasgupta-major_data_stream_processing_technologies_Triparna_Dasgupta.pdf)
+
+Machine learning
+* [Deep learning is eating software - Pete Warden](https://petewarden.com/2017/11/13/deep-learning-is-eating-software/)
+* [Software 2.0 - Andrej Karpathy](https://medium.com/@karpathy/software-2-0-a64152b37c35)
+* [Machine Learning: The High-Interest Credit Card of Technical Debt - D. Sculley et al @ GoogleInc](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43146.pdf)
