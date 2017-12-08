@@ -79,6 +79,6 @@ Kafka related stuff
 * [Comparing Apache Spark and Apache Storm](https://static.epcc.ed.ac.uk/dissertations/hpc-msc/2015-2016/Triparna_Dasgupta-major_data_stream_processing_technologies_Triparna_Dasgupta.pdf)
 
 Machine learning
-* [Deep learning is eating software - Pete Warden](https://petewarden.com/2017/11/13/deep-learning-is-eating-software/)
-* [Software 2.0 - Andrej Karpathy](https://medium.com/@karpathy/software-2-0-a64152b37c35)
-* [Machine Learning: The High-Interest Credit Card of Technical Debt - D. Sculley et al @ GoogleInc](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43146.pdf)
+* [Deep learning is eating software](https://petewarden.com/2017/11/13/deep-learning-is-eating-software/) [Pete Warden](https://petewarden.com/)
+* [Software 2.0](https://medium.com/@karpathy/software-2-0-a64152b37c35) [Andrej Karpathy](https://medium.com/@karpathy)
+* [Machine Learning: The High-Interest Credit Card of Technical Debt](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43146.pdf) [D.Sculley et al, GoogleInc](https://research.google.com/)
