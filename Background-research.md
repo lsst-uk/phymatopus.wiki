@@ -82,3 +82,4 @@ Machine learning
 * [Deep learning is eating software](https://petewarden.com/2017/11/13/deep-learning-is-eating-software/) ([Pete Warden](https://petewarden.com/))
 * [Software 2.0](https://medium.com/@karpathy/software-2-0-a64152b37c35) ([Andrej Karpathy](https://medium.com/@karpathy))
 * [Machine Learning: The High-Interest Credit Card of Technical Debt](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43146.pdf) ([Google research](https://research.google.com/))
+* [xkcd](https://xkcd.com/1838/)
